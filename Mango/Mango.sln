@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FrontEnd", "FrontEnd", "{807CB917-7BAE-449B-80E4-4A88E40CA215}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GateWay", "GateWay", "{2589CC88-04B2-4F0E-8BED-B878C3A85594}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Integration", "Integration", "{1B5F1B7C-F8C0-485A-9CDB-15DA6AA60058}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{694E9388-DBB5-423E-A978-43BBF5BBFDED}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Mango.Services.CouponAPI", "Mango.Services.CouponAPI\Mango.Services.CouponAPI.csproj", "{1B94B1F3-2DBB-4A24-8705-6CC184F63100}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Services.AuthAPI", "Mango.Services.AuthAPI\Mango.Services.AuthAPI.csproj", "{3D00CB20-76A2-46F6-B874-9B72FDCA5562}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B94B1F3-2DBB-4A24-8705-6CC184F63100}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B94B1F3-2DBB-4A24-8705-6CC184F63100}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B94B1F3-2DBB-4A24-8705-6CC184F63100}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B94B1F3-2DBB-4A24-8705-6CC184F63100}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D00CB20-76A2-46F6-B874-9B72FDCA5562}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D00CB20-76A2-46F6-B874-9B72FDCA5562}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D00CB20-76A2-46F6-B874-9B72FDCA5562}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D00CB20-76A2-46F6-B874-9B72FDCA5562}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1B94B1F3-2DBB-4A24-8705-6CC184F63100} = {694E9388-DBB5-423E-A978-43BBF5BBFDED}
+		{3D00CB20-76A2-46F6-B874-9B72FDCA5562} = {694E9388-DBB5-423E-A978-43BBF5BBFDED}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF14EAB3-E710-4826-A607-96EE01653D42}
+	EndGlobalSection
+EndGlobal

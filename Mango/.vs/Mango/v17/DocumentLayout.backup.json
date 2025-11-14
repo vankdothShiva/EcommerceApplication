@@ -1,0 +1,563 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\angular\\MicroService\\Mango\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\service\\iservice\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\service\\iservice\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\service\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\service\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\service\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\service\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\dto\\registerationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\dto\\registerationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\model\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\model\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.authapi\\mango.services.authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D00CB20-76A2-46F6-B874-9B72FDCA5562}|Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj|solutionrelative:mango.services.authapi\\mango.services.authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\mango.services.couponapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\mango.services.couponapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\service\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\service\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\repository\\icoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\repository\\icoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\model\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\model\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\model\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\model\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\model\\dto\\coupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\model\\dto\\coupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|d:\\angular\\microservice\\mango\\mango.services.couponapi\\migrations\\20251110154130_addcoupondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B94B1F3-2DBB-4A24-8705-6CC184F63100}|Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\migrations\\20251110154130_addcoupondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:20:04.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthAPIController.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Controllers\\AuthAPIController.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Controllers\\AuthAPIController.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Controllers\\AuthAPIController.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Controllers\\AuthAPIController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAgwCMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:13:11.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\DTO\\UserDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\UserDto.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\DTO\\UserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:11:25.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ResponseDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\ResponseDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\DTO\\ResponseDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\ResponseDto.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\DTO\\ResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:11:22.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterationRequestDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\RegisterationRequestDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\DTO\\RegisterationRequestDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\RegisterationRequestDto.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\DTO\\RegisterationRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:11:21.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\DTO\\LoginResponseDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\LoginResponseDto.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\DTO\\LoginResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:11:20.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:11:19.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\IService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Service\\IService\\IAuthService.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\IService\\IAuthService.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Service\\IService\\IAuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:10:12.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IJwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\IService\\IJwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Service\\IService\\IJwtTokenGenerator.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\IService\\IJwtTokenGenerator.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Service\\IService\\IJwtTokenGenerator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:09:59.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:09:01.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\JwtOptions.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\JwtOptions.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\JwtOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:06:54.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\ApplicationUser.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\ApplicationUser.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:06:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Service\\JwtTokenGenerator.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Service\\JwtTokenGenerator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:05:35.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Service\\AuthService.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Service\\AuthService.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Service\\AuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:05:07.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\appsettings.json",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\appsettings.json",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T16:42:40.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignUp.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\SignUp.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Model\\SignUp.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Model\\SignUp.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Model\\SignUp.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:25:43.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Program.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Program.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Program.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAABsAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:00:59.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Mango.Services.AuthAPI.csproj",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Mango.Services.AuthAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T12:57:56.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Mango.Services.CouponAPI.csproj",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Mango.Services.CouponAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T12:57:36.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "Mango.Services.AuthAPI\\Data\\AuthDbContext.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.AuthAPI\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "Mango.Services.AuthAPI\\Data\\AuthDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:57:20.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Controllers\\CouponController.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Controllers\\CouponController.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Controllers\\CouponController.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Controllers\\CouponController.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAUwBwAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:51:20.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResponseDto.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\DTO\\ResponseDto.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Model\\DTO\\ResponseDto.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\DTO\\ResponseDto.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Model\\DTO\\ResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:44:47.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\MappingConfig.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\MappingConfig.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\MappingConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:31:30.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Service\\CouponService.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Service\\CouponService.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Service\\CouponService.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Service\\CouponService.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAqwCoAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:23:03.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ICoupon.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Repository\\ICoupon.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Repository\\ICoupon.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Repository\\ICoupon.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Repository\\ICoupon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:20:27.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251110154130_AddCouponDb.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Migrations\\20251110154130_AddCouponDb.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Migrations\\20251110154130_AddCouponDb.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Migrations\\20251110154130_AddCouponDb.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Migrations\\20251110154130_AddCouponDb.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T15:41:30.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\appsettings.json",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\appsettings.json",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T14:47:59.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Program.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Program.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:47:26.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:45:00.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CouponDTO.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\DTO\\CouponDTO.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Model\\DTO\\CouponDTO.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\DTO\\CouponDTO.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Model\\DTO\\CouponDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:32:33.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\Coupon.cs",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Model\\Coupon.cs",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Model\\Coupon.cs",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Model\\Coupon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:31:14.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\angular\\MicroService\\Mango\\Mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAgAAAAAAAAAAABRwBYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T14:29:21.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
